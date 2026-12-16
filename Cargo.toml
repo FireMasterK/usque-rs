@@ -37,7 +37,7 @@ futures-util = "0.3"
 h2 = "0.4"
 h3 = {version = "0.0.8", features = ["tracing"]}
 h3-datagram = "0.0.2"
-h3-quinn = {version = "0.0.10", features = ["datagram"]}
+h3-quinn = {version = "0.0.12", features = ["datagram"]}
 hex = "0.4"
 http = "1"
 http-body-util = "0.1"
